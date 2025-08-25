@@ -1,0 +1,21 @@
+[project]
+name = "mcp-server-uyuni-loki"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx",
+    "mcp[cli]",
+    "rpdb",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+mcp-server-uyuni-loki = "main:main"
